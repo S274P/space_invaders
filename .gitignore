@@ -1,6 +1,5 @@
 __pycache__/
 venv/
 *.pyc
-*.pyo
 .DS_Store
 scores.json
